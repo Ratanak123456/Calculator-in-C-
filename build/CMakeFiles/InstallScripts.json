@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ichigo/Calulator/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

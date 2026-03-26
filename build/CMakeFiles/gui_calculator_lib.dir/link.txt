@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgui_calculator_lib.a CMakeFiles/gui_calculator_lib.dir/src/gui_calculator.cpp.o
+/usr/bin/ranlib libgui_calculator_lib.a
