@@ -1,0 +1,34 @@
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt.user
+CMakeSettings.json
+cmake_install.cmake
+Makefile
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Artifacts
+calculator
+test_calculator
+libcalculator_lib.a
+libgui_calculator_lib.a
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.pdb
+
+# vcpkg
+vcpkg_installed/
+
+# IDEs
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
